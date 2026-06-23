@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Editkaro</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Creative Video Editing Agency</h1>
+
+        <p>
+            We create engaging short-form videos,
+            gaming edits, football edits, anime edits,
+            ads and documentary style content.
+        </p>
+
+        <button class="btn">
+            Explore Portfolio
+        </button>
+    </section>
+
+    <section id="portfolio">
+
+        <h2 class="section-title">
+            Our Portfolio
+        </h2>
+
+        <div class="filters">
+
+            <button onclick="filterVideos('all')">
+                All
+            </button>
+
+            <button onclick="filterVideos('gaming')">
+                Gaming
+            </button>
+
+            <button onclick="filterVideos('anime')">
+                Anime
+            </button>
+
+            <button onclick="filterVideos('football')">
+                Football
+            </button>
+
+            <button onclick="filterVideos('ads')">
+                Ads
+            </button>
+
+        </div>
+
+        <div class="portfolio">
+
+            <div class="card gaming">
+                <img src="https://picsum.photos/400/250?1">
+                <div class="card-content">
+                    <h3>Gaming Edit</h3>
+                    <p>Fast paced gaming montage.</p>
+                </div>
+            </div>
+
+            <div class="card anime">
+                <img src="https://picsum.photos/400/250?2">
+                <div class="card-content">
+                    <h3>Anime Edit</h3>
+                    <p>Cinematic anime transitions.</p>
+                </div>
+            </div>
+
+            <div class="card football">
+                <img src="https://picsum.photos/400/250?3">
+                <div class="card-content">
+                    <h3>Football Edit</h3>
+                    <p>Match highlights and edits.</p>
+                </div>
+            </div>
+
+            <div class="card ads">
+                <img src="https://picsum.photos/400/250?4">
+                <div class="card-content">
+                    <h3>Commercial Ad</h3>
+                    <p>Product promotion videos.</p>
+                </div>
+            </div>
+
+            <div class="card gaming">
+                <img src="https://picsum.photos/400/250?5">
+                <div class="card-content">
+                    <h3>Esports Trailer</h3>
+                    <p>Professional esports showcase.</p>
+                </div>
+            </div>
+
+            <div class="card ads">
+                <img src="https://picsum.photos/400/250?6">
+                <div class="card-content">
+                    <h3>eCommerce Ad</h3>
+                    <p>Social media marketing content.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="about">
+
+        <h2>About Editkaro</h2>
+
+        <p>
+            Editkaro is a creative video editing agency
+            focused on creating impactful digital content
+            for creators, brands and businesses.
+        </p>
+
+    </section>
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: contact@editkaro.in</p>
+        <p>Instagram: @editkaro</p>
+
+    </section>
+
+    <footer>
+        <p>Assignment Project - Editkaro Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
